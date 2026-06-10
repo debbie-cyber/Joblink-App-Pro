@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JobLink SaaS Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo-area"><span>JobLink</span></div>
+</nav>
+
+<div class="app-container">
+    <aside class="sidebar">
+        <div class="profile-card">
+            <div class="avatar">JL</div>
+            <h2>JobLink Enterprise</h2>
+            <p style="color: #666; font-size: 12px;">SaaS Mode Active</p>
+        </div>
+        <ul class="menu-items">
+            <li><a href="#" class="active">🏠 Home Feed</a></li>
+            <li><a href="#" id="loadJobsTrigger">💼 Find Active Jobs</a></li>
+        </ul>
+    </aside>
+
+    <main class="feed-area">
+        <h2 style="margin-bottom: 20px;" id="feedHeading">Welcome to your Network Feed</h2>
+
+        <div id="dynamicContentContainer">
+            <p style="color: var(--text-muted);">Click "Find Active Jobs" in the sidebar to populate data streams from the live relational database repository layers.</p>
+        </div>
+    </main>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
